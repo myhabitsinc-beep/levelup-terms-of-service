@@ -1,189 +1,1507 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Level Up: Anime Workout RPG — Terms of Service</title>
 
-  <style>
-    :root{
-      --bg:#0b1220;
-      --card:rgba(255,255,255,.06);
-      --border:rgba(255,255,255,.12);
-      --text:#e9eef7;
-      --muted:rgba(233,238,247,.72);
-      --accent:#38bdf8;
-      --accent2:#60a5fa;
-    }
-    *{box-sizing:border-box}
-    body{
-      margin:0;
-      font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
-      background:
-        radial-gradient(1200px 600px at 20% -10%, rgba(56,189,248,.22), transparent 60%),
-        radial-gradient(1000px 600px at 120% 10%, rgba(96,165,250,.18), transparent 55%),
-        var(--bg);
-      color:var(--text);
-      line-height:1.65;
-    }
-    header{text-align:center;padding:28px 16px 12px}
-    header h1{margin:0;font-size:clamp(22px,3.5vw,34px)}
-    header p{margin:8px 0 0;color:var(--muted);font-size:14px}
-    .wrap{max-width:920px;margin:0 auto;padding:14px 16px 56px}
-    .card{
-      background:var(--card);
-      border:1px solid var(--border);
-      border-radius:16px;
-      padding:18px;
-      backdrop-filter:blur(8px);
-      box-shadow:0 12px 30px rgba(0,0,0,.35);
-    }
-    .meta{display:flex;flex-wrap:wrap;gap:10px 18px;margin:10px 0 18px;color:var(--muted);font-size:14px}
-    a{color:var(--accent);text-decoration:none}
-    a:hover{text-decoration:underline}
-    h2{margin:22px 0 10px;font-size:18px;color:var(--accent2)}
-    p{margin:10px 0}
-    ul{margin:10px 0 10px 20px}
-    li{margin:6px 0}
-    .toc{
-      margin:8px 0 18px;
-      padding:12px;
-      border-radius:12px;
-      border:1px solid var(--border);
-      background:rgba(0,0,0,.18);
-    }
-    footer{text-align:center;color:var(--muted);font-size:13px;margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.10)}
-  </style>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Terms of Service for Level Up: Anime Workout RPG">
+
+    <meta name="theme-color" content="#111827">
+
+    <title>Terms of Service | Level Up: Anime Workout RPG</title>
+
+    <style>
+
+        :root {
+            color-scheme: dark;
+            --background: #0b1120;
+            --card: #141923;
+            --border: #374151;
+            --text: #f3f4f6;
+            --muted: #cbd5e1;
+            --accent: #90caf9;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            padding: 24px 16px;
+            background: var(--background);
+            color: var(--text);
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 16px;
+            line-height: 1.75;
+            overflow-wrap: anywhere;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 32px;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+        }
+
+        header {
+            text-align: center;
+            padding-bottom: 24px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .app-name {
+            color: var(--accent);
+            font-size: 14px;
+            font-weight: bold;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            font-size: 34px;
+            line-height: 1.25;
+            margin: 12px 0;
+            color: #ffffff;
+        }
+
+        h2 {
+            font-size: 23px;
+            line-height: 1.4;
+            margin-top: 40px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--border);
+            color: var(--accent);
+        }
+
+        h3 {
+            font-size: 18px;
+            color: #ffffff;
+            margin-top: 24px;
+        }
+
+        p {
+            margin: 12px 0;
+        }
+
+        ul, ol {
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        a:hover {
+            color: #ffffff;
+        }
+
+        a:focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 4px;
+        }
+
+        .muted {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .notice {
+            margin: 24px 0;
+            padding: 18px;
+            background: #192638;
+            border-left: 4px solid #64b5f6;
+            border-radius: 6px;
+        }
+
+        nav {
+            margin: 28px 0;
+            padding: 20px;
+            background: #101622;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+        }
+
+        nav h2 {
+            margin: 0 0 12px;
+            padding: 0;
+            border: none;
+            font-size: 20px;
+        }
+
+        nav ol {
+            margin-bottom: 0;
+        }
+
+        section {
+            scroll-margin-top: 20px;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+
+            body {
+                padding: 10px;
+                font-size: 15px;
+            }
+
+            main {
+                padding: 20px;
+                border-radius: 10px;
+            }
+
+            h1 {
+                font-size: 27px;
+            }
+
+            h2 {
+                font-size: 21px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+        }
+
+    </style>
+
 </head>
 
 <body>
-<header>
-  <h1>Terms of Service</h1>
-  <p>Level Up: Anime Workout RPG</p>
-</header>
 
-<div class="wrap">
-<div class="card">
+<main>
 
-<div class="meta">
-  <div><strong>Effective Date:</strong> October 2025</div>
-  <div><strong>Developer:</strong> MyHabitsInc (Sole Trader)</div>
-  <div><strong>Contact:</strong> <a href="mailto:myhabitsinc@gmail.com">myhabitsinc@gmail.com</a></div>
-</div>
+    <header>
 
-<h2 id="acceptance">Acceptance of Terms</h2>
-<p>
-By downloading or using <strong>Level Up: Anime Workout RPG</strong> (“the App”), you agree to these Terms.
-If you do not agree, you must not use the App.
-</p>
+        <div class="app-name">
+            Level Up: Anime Workout RPG
+        </div>
 
-<h2 id="description">Nature and Purpose of the App</h2>
-<p>
-The App is an <strong>entertainment-focused game</strong> featuring fictional RPG mechanics such as levels,
-experience points, streaks, and achievements.
-</p>
-<p>
-Any references to workouts, exercises, or physical activity exist solely as
-<strong>user-defined gameplay inputs</strong> and abstractions within the game system.
-</p>
-<p>
-The App is <strong>not instructional software</strong> and does <strong>not</strong> provide:
-</p>
-<ul>
-  <li>Exercise instruction or demonstrations</li>
-  <li>Fitness, health, or medical advice</li>
-  <li>Training plans, recommendations, or coaching</li>
-  <li>Any kind of behavioral guidance</li>
-</ul>
+        <h1>Terms of Service</h1>
 
-<h2 id="eligibility">Eligibility</h2>
-<p>
-You must be at least 13 years old to use the App. Users under 18 must have parental or guardian consent.
-</p>
+        <p class="muted">
+            Last updated: 8 December 2026
+        </p>
 
-<h2 id="responsibilities">User Responsibility</h2>
-<ul>
-  <li>You are solely responsible for your real-world actions and decisions.</li>
-  <li>You understand the App does not guide or evaluate physical activity.</li>
-  <li>You agree not to rely on the App for health, safety, or performance decisions.</li>
-  <li>You will use the App only for lawful purposes.</li>
-</ul>
+        <p class="muted">
+            Developer: MyHabitsInc
+            <br>
+            Independent developer based in Ireland
+        </p>
 
-<h2 id="safety">Health & Safety Disclaimer</h2>
-<p>
-The App does not monitor physical condition, assess suitability for exercise, or provide safety guidance.
-</p>
-<p>
-Any physical activity you choose to perform is undertaken independently of the App and at your own risk.
-You acknowledge that physical activity carries inherent risk.
-</p>
+    </header>
 
-<h2 id="imagery">Visual Content Disclaimer</h2>
-<p>
-The App may display visual icons or images referencing exercises or actions.
-These visuals are <strong>fictional, illustrative, and game-related only</strong>.
-</p>
-<p>
-They are not demonstrations, instructions, or representations of proper technique and should not be relied upon.
-</p>
+    <div class="notice">
 
-<h2 id="purchases">In-App Purchases</h2>
-<p>
-Optional premium features (“Level Up Pro”) are processed exclusively through Google Play Billing.
-We do not store or process payment data.
-</p>
+        <strong>Important:</strong>
 
-<h2 id="privacy">Privacy</h2>
-<p>
-Use of the App is governed by our Privacy Policy:
-<a href="https://myhabitsinc-beep.github.io/levelup-privacy-policy/">
-https://myhabitsinc-beep.github.io/levelup-privacy-policy/
-</a>
-</p>
+        <p>
+            Level Up: Anime Workout RPG is a motivational
+            fitness-tracking application, not a medical
+            service or a substitute for professional
+            fitness or healthcare advice.
+        </p>
 
-<h2 id="thirdparty">Third-Party Services</h2>
-<ul>
-  <li>Google AdMob</li>
-  <li>Google Play Billing</li>
-  <li>Google Play Services</li>
-</ul>
+        <p>
+            Optional usage analytics is not required
+            to use the App. Accepting these Terms does
+            not constitute consent to optional analytics.
+        </p>
 
-<h2 id="termination">Termination</h2>
-<p>
-We may suspend or terminate access to the App at any time.
-You may stop using the App by uninstalling it.
-</p>
+    </div>
 
-<h2 id="liability">Limitation of Liability</h2>
-<ul>
-  <li>The App is provided “as is” without warranties.</li>
-  <li>We are not liable for injuries, losses, or damages arising from use or misuse.</li>
-  <li>We do not guarantee availability, accuracy, or uninterrupted operation.</li>
-</ul>
+    <nav aria-label="Table of contents">
 
-<h2 id="law">Governing Law</h2>
-<p>
-These Terms are governed by the laws of the developer’s country of residence.
-</p>
+        <h2>Contents</h2>
 
-<h2 id="changes">Changes</h2>
-<p>
-We may update these Terms periodically. The current version is always available at:
-<a href="https://myhabitsinc-beep.github.io/levelup-terms-of-service/">
-https://myhabitsinc-beep.github.io/levelup-terms-of-service/
-</a>
-</p>
+        <ol>
+            <li><a href="#acceptance">Acceptance of Terms</a></li>
+            <li><a href="#description">Description of the App</a></li>
+            <li><a href="#eligibility">Age Eligibility</a></li>
+            <li><a href="#responsibilities">User Responsibilities</a></li>
+            <li><a href="#safety">Health and Safety</a></li>
+            <li><a href="#purchases">Purchases and Subscriptions</a></li>
+            <li><a href="#privacy">Data Handling and Privacy</a></li>
+            <li><a href="#local-data">Local Data and Backups</a></li>
+            <li><a href="#third-parties">Third-Party Services</a></li>
+            <li><a href="#gameplay">Gameplay and App Updates</a></li>
+            <li><a href="#intellectual-property">Intellectual Property</a></li>
+            <li><a href="#termination">Termination</a></li>
+            <li><a href="#liability">Liability and Consumer Rights</a></li>
+            <li><a href="#changes">Changes to These Terms</a></li>
+            <li><a href="#contact">Governing Law and Contact</a></li>
+        </ol>
 
-<h2 id="contact">Contact</h2>
-<p>
-📧 <a href="mailto:myhabitsinc@gmail.com">myhabitsinc@gmail.com</a>
-</p>
+    </nav>
 
-<footer>
-MyHabitsInc • Level Up: Anime Workout RPG
-</footer>
+    <section id="acceptance">
 
-</div>
-</div>
+        <h2>1. Acceptance of Terms</h2>
+
+        <p>
+            These Terms of Service ("Terms") govern your
+            use of Level Up: Anime Workout RPG, also
+            referred to as LevelUpRPG ("the App").
+        </p>
+
+        <p>
+            The App is operated by Murchadh Magee,
+            an independent developer based in Ireland,
+            operating under the developer name MyHabitsInc
+            ("we", "us", or "our").
+        </p>
+
+        <p>
+            By accepting these Terms during onboarding,
+            you agree to comply with them when using
+            the App.
+        </p>
+
+        <p>
+            If you do not agree to these Terms,
+            you should not continue using the App.
+        </p>
+
+        <p>
+            Our Privacy Policy explains how personal
+            data is handled in connection with the App.
+            Acknowledging the Privacy Policy does not
+            constitute consent to optional processing.
+        </p>
+
+        <p>
+            Acceptance of these Terms is separate from
+            any choice concerning optional usage analytics
+            or advertising-related consent.
+        </p>
+
+        <p>
+            Nothing in these Terms removes or restricts
+            any mandatory rights available to you under
+            applicable consumer protection or data
+            protection law.
+        </p>
+
+    </section>
+
+    <section id="description">
+
+        <h2>2. Description of the App</h2>
+
+        <p>
+            Level Up: Anime Workout RPG is a gamified
+            fitness-tracking application designed to
+            encourage regular physical activity through
+            role-playing game mechanics.
+        </p>
+
+        <p>
+            The App includes features such as:
+        </p>
+
+        <ul>
+            <li>Manual workout and exercise logging.</li>
+            <li>Experience points (XP) and character levels.</li>
+            <li>Character classes and avatar progression.</li>
+            <li>Workout routines and exercise history.</li>
+            <li>Streaks, achievements, ranks and badges.</li>
+            <li>Optional reminders and notifications.</li>
+            <li>Optional premium features.</li>
+        </ul>
+
+        <p>
+            The App is intended for general fitness
+            motivation, personal activity tracking
+            and entertainment.
+        </p>
+
+        <p>
+            The App does not diagnose medical conditions,
+            assess your physical fitness or guarantee
+            improvements in strength, endurance, body
+            composition or general health.
+        </p>
+
+    </section>
+
+    <section id="eligibility">
+
+        <h2>3. Age Eligibility</h2>
+
+        <h3>3.1 Minimum age for using the App</h3>
+
+        <p>
+            The App is intended for individuals aged
+            13 years or older.
+        </p>
+
+        <p>
+            Individuals under 13 are not permitted to
+            use the App.
+        </p>
+
+        <p>
+            If you are under 18, you should review these
+            Terms with your parent or legal guardian
+            and obtain their permission where required
+            by applicable law.
+        </p>
+
+        <p>
+            Any purchases made by a minor must be
+            appropriately authorised by a parent
+            or legal guardian.
+        </p>
+
+        <h3>3.2 Separate analytics eligibility</h3>
+
+        <p>
+            Eligibility to use the App is separate from
+            eligibility to provide consent to optional
+            usage analytics.
+        </p>
+
+        <p>
+            The App applies a minimum age of 16 for
+            enabling optional usage analytics.
+        </p>
+
+        <p>
+            Users aged 16 or older may enable optional
+            analytics only if they are legally permitted
+            to provide their own consent under the
+            laws applicable to them.
+        </p>
+
+        <p>
+            Users who declare that they are under 16
+            cannot enable optional usage analytics.
+        </p>
+
+        <p>
+            Age eligibility is based on information
+            voluntarily provided by the user. The App
+            stores the resulting analytics eligibility
+            status locally on the device.
+        </p>
+
+        <p>
+            Users may skip the optional analytics age
+            question and continue using the App with
+            analytics disabled, subject to the minimum
+            age requirements for using the App.
+        </p>
+
+        <p>
+            Declaring an eligible age does not
+            automatically enable analytics. A separate
+            affirmative consent choice is required.
+        </p>
+
+    </section>
+
+    <section id="responsibilities">
+
+        <h2>4. User Responsibilities</h2>
+
+        <p>
+            When using the App, you agree to:
+        </p>
+
+        <ul>
+
+            <li>
+                Use the App for lawful purposes.
+            </li>
+
+            <li>
+                Exercise reasonable care when performing
+                physical activities.
+            </li>
+
+            <li>
+                Make fitness decisions appropriate
+                to your own abilities and circumstances.
+            </li>
+
+            <li>
+                Provide accurate information where
+                necessary for the App's functionality.
+            </li>
+
+            <li>
+                Avoid deliberately exploiting defects,
+                manipulating purchase entitlements or
+                bypassing payment mechanisms.
+            </li>
+
+            <li>
+                Avoid introducing malicious software
+                or interfering with the operation
+                or security of the App.
+            </li>
+
+            <li>
+                Respect applicable intellectual
+                property rights.
+            </li>
+
+        </ul>
+
+        <p>
+            You must not unlawfully copy, modify,
+            redistribute or reverse-engineer the App.
+            This restriction does not prevent activities
+            expressly permitted by applicable law.
+        </p>
+
+    </section>
+
+    <section id="safety">
+
+        <h2>5. Health and Safety</h2>
+
+        <p>
+            The App provides general fitness-tracking
+            and motivational features.
+        </p>
+
+        <p>
+            It is not a medical device and does not
+            provide personalised medical advice,
+            diagnosis, treatment or professional
+            exercise prescriptions.
+        </p>
+
+        <p>
+            Before beginning or materially changing
+            an exercise programme, consider consulting
+            an appropriately qualified healthcare or
+            fitness professional.
+        </p>
+
+        <p>
+            This is particularly important if you have
+            an existing medical condition, injury,
+            physical limitation or other concern
+            affecting your ability to exercise safely.
+        </p>
+
+        <p>
+            You should:
+        </p>
+
+        <ul>
+
+            <li>
+                Exercise within your own physical
+                capabilities.
+            </li>
+
+            <li>
+                Use appropriate technique and equipment.
+            </li>
+
+            <li>
+                Allow sufficient time for recovery.
+            </li>
+
+            <li>
+                Avoid exercising through injury,
+                significant pain or illness.
+            </li>
+
+            <li>
+                Stop exercising and seek appropriate
+                assistance if you experience concerning
+                symptoms.
+            </li>
+
+        </ul>
+
+        <h3>5.1 Gamification and exercise intensity</h3>
+
+        <p>
+            Experience points, character levels,
+            avatar evolutions, ranks, streaks and
+            other game rewards are entertainment
+            and motivational features.
+        </p>
+
+        <p>
+            They are not validated measures of physical
+            health, strength, fitness, exercise quality,
+            recovery or medical readiness.
+        </p>
+
+        <p>
+            You should never increase exercise intensity,
+            duration or frequency solely to obtain XP,
+            maintain a streak, unlock a reward or
+            progress your character.
+        </p>
+
+        <p>
+            Your physical wellbeing takes priority
+            over any in-game objective.
+        </p>
+
+        <h3>5.2 Manually entered information</h3>
+
+        <p>
+            The App allows users to manually record
+            workout information and related fitness
+            measurements.
+        </p>
+
+        <p>
+            Such information is not independently
+            medically validated by the App.
+        </p>
+
+        <p>
+            The App should not be relied upon to monitor
+            a medical condition or determine whether
+            an exercise is safe for you.
+        </p>
+
+    </section>
+
+    <section id="purchases">
+
+        <h2>6. Purchases and Subscriptions</h2>
+
+        <h3>6.1 Optional premium features</h3>
+
+        <p>
+            The App offers optional premium features
+            through Level Up Pro.
+        </p>
+
+        <p>
+            Available subscription plans may include
+            monthly and annual subscriptions.
+        </p>
+
+        <p>
+            The applicable price, billing period,
+            renewal conditions and included features
+            are presented before you complete
+            your purchase.
+        </p>
+
+        <p>
+            Purchasing a subscription is optional.
+            Free features remain available without
+            purchasing Level Up Pro.
+        </p>
+
+        <h3>6.2 Payment processing</h3>
+
+        <p>
+            In-app purchases are processed through
+            Google Play Billing.
+        </p>
+
+        <p>
+            We do not directly collect or store your
+            full payment card details.
+        </p>
+
+        <p>
+            Google processes payment information
+            and provides purchase-related information
+            necessary to verify and manage
+            purchase entitlements.
+        </p>
+
+        <h3>6.3 Automatic renewal</h3>
+
+        <p>
+            Recurring subscriptions automatically
+            renew at the end of their applicable
+            billing period unless cancelled in
+            accordance with Google Play's subscription
+            procedures and the conditions presented
+            at purchase.
+        </p>
+
+        <p>
+            Any changes to subscription prices or renewal
+            conditions will be handled in accordance
+            with applicable law and Google Play's
+            relevant requirements.
+        </p>
+
+        <h3>6.4 Cancelling a subscription</h3>
+
+        <p>
+            You can manage or cancel your subscription
+            through the Google Play Store:
+        </p>
+
+        <ol>
+
+            <li>Open the Google Play Store.</li>
+
+            <li>Select your profile icon.</li>
+
+            <li>Select Payments &amp; subscriptions.</li>
+
+            <li>Select Subscriptions.</li>
+
+            <li>Select Level Up: Anime Workout RPG.</li>
+
+            <li>Follow the cancellation instructions.</li>
+
+        </ol>
+
+        <p>
+            You may also manage your subscriptions at:
+        </p>
+
+        <p>
+            <a href="https://play.google.com/store/account/subscriptions">
+                Google Play Subscriptions
+            </a>
+        </p>
+
+        <div class="notice">
+
+            <strong>
+                Uninstalling the App does not
+                automatically cancel your subscription.
+            </strong>
+
+            <p>
+                You must separately cancel any active
+                subscription through Google Play.
+            </p>
+
+        </div>
+
+        <p>
+            Following ordinary subscription cancellation,
+            premium access generally remains available
+            until the end of the current paid billing
+            period, subject to the purchase conditions
+            and any applicable refund or termination
+            arrangements.
+        </p>
+
+        <h3>6.5 Refunds and statutory withdrawal rights</h3>
+
+        <p>
+            Refund requests may be submitted through
+            Google Play or by contacting us using the
+            contact details provided below.
+        </p>
+
+        <p>
+            Google Play's refund procedures are
+            available at:
+        </p>
+
+        <p>
+            <a href="https://support.google.com/googleplay/answer/2479637">
+                Google Play Refund Policies
+            </a>
+        </p>
+
+        <p>
+            Consumers in Ireland and the European Union
+            may have statutory cancellation or withdrawal
+            rights, including a 14-day withdrawal period
+            for qualifying distance contracts.
+        </p>
+
+        <p>
+            The availability and exercise of these rights,
+            and any lawful exceptions, depend on the
+            nature of the purchase and the circumstances
+            in which digital content or services
+            are supplied.
+        </p>
+
+        <p>
+            Acceptance of these general Terms does not,
+            by itself, waive any statutory withdrawal
+            or refund rights.
+        </p>
+
+        <p>
+            To exercise an applicable statutory
+            withdrawal right, you may contact us
+            with a clear statement of your decision,
+            including sufficient information to
+            identify the relevant purchase.
+        </p>
+
+        <p>
+            Nothing in these Terms limits any mandatory
+            rights to cancellation, repair, replacement,
+            price reduction, refund or other remedies
+            available under applicable consumer law.
+        </p>
+
+    </section>
+
+    <section id="privacy">
+
+        <h2>7. Data Handling and Privacy</h2>
+
+        <p>
+            Information about how personal data is
+            collected, processed, stored and protected
+            is provided in our Privacy Policy:
+        </p>
+
+        <p>
+            <a href="https://myhabitsinc-beep.github.io/levelup-privacy-policy/">
+                Level Up: Anime Workout RPG Privacy Policy
+            </a>
+        </p>
+
+        <h3>7.1 Locally stored information</h3>
+
+        <p>
+            The App primarily stores workout records,
+            character progression, experience points,
+            preferences and related gameplay information
+            on your device.
+        </p>
+
+        <p>
+            Certain information may also be included
+            in operating system backups, as explained
+            in our Privacy Policy.
+        </p>
+
+        <h3>7.2 Optional usage analytics</h3>
+
+        <p>
+            From version 87, the App includes optional
+            usage analytics through Google Analytics
+            for Firebase.
+        </p>
+
+        <p>
+            Optional analytics helps us understand
+            general App usage and improve the onboarding,
+            workout logging and RPG experience.
+        </p>
+
+        <p>
+            Where enabled, analytics may include
+            information such as:
+        </p>
+
+        <ul>
+
+            <li>App sessions and screen views.</li>
+
+            <li>Onboarding interactions and milestones.</li>
+
+            <li>General workout logging events.</li>
+
+            <li>Character progression and level events.</li>
+
+            <li>Analytics identifiers.</li>
+
+            <li>App and device information.</li>
+
+        </ul>
+
+        <p>
+            Our custom analytics events are designed
+            not to include your name, body weight,
+            detailed exercise measurements or
+            individual exercise records.
+        </p>
+
+        <p>
+            Optional analytics is disabled by default
+            until an eligible user provides separate
+            affirmative consent.
+        </p>
+
+        <p>
+            You may decline optional analytics without
+            losing access to App functionality.
+        </p>
+
+        <p>
+            If you enable analytics, you may subsequently
+            withdraw your consent through the Privacy
+            section of the App's Settings.
+        </p>
+
+        <p>
+            Withdrawing consent stops further optional
+            analytics collection through the App.
+            It does not automatically erase information
+            previously collected while consent was valid.
+        </p>
+
+        <p>
+            Information about your data protection
+            rights and how to submit a request is
+            available in our Privacy Policy.
+        </p>
+
+        <h3>7.3 Advertising</h3>
+
+        <p>
+            The App may display advertisements supplied
+            through Google AdMob.
+        </p>
+
+        <p>
+            Advertising-related data processing and
+            consent choices are managed separately
+            from optional Firebase usage analytics.
+        </p>
+
+        <p>
+            Declining optional usage analytics does not
+            necessarily disable advertisements or
+            other data processing that is separately
+            authorised or otherwise lawful.
+        </p>
+
+    </section>
+
+    <section id="local-data">
+
+        <h2>8. Local Data and Backups</h2>
+
+        <p>
+            Much of your App progress is stored
+            locally on your device.
+        </p>
+
+        <p>
+            Locally stored information may include:
+        </p>
+
+        <ul>
+
+            <li>Workout history.</li>
+
+            <li>Saved exercise routines.</li>
+
+            <li>Experience points and character levels.</li>
+
+            <li>Streaks, ranks and badges.</li>
+
+            <li>Character and App preferences.</li>
+
+        </ul>
+
+        <p>
+            Uninstalling the App, clearing App data,
+            performing a factory reset, losing your
+            device or changing devices may result
+            in the loss of locally stored information.
+        </p>
+
+        <p>
+            Android backup and restoration features
+            may preserve certain App information,
+            depending on your device, operating system,
+            account settings and available backups.
+        </p>
+
+        <p>
+            We cannot guarantee that every item of
+            locally stored information will be
+            successfully backed up or restored.
+        </p>
+
+        <p>
+            In supported versions of the App,
+            analytics consent preferences are excluded
+            from the App's configured Android backups.
+            Users may therefore be asked to make a
+            new analytics consent choice after restoring
+            or reinstalling the App.
+        </p>
+
+        <p>
+            Purchase entitlements may be restored
+            separately through Google Play, subject
+            to your Google account and the status
+            of the relevant purchase or subscription.
+        </p>
+
+        <p>
+            Nothing in this section excludes any
+            responsibility or remedy required by
+            applicable law.
+        </p>
+
+    </section>
+
+    <section id="third-parties">
+
+        <h2>9. Third-Party Services</h2>
+
+        <p>
+            The App uses third-party services to support
+            certain functionality, including:
+        </p>
+
+        <ul>
+
+            <li>Google AdMob for advertising.</li>
+
+            <li>Google Play Billing for purchases.</li>
+
+            <li>
+                Google Analytics for Firebase for
+                optional usage analytics.
+            </li>
+
+            <li>
+                Google Play and Android services
+                supporting distribution, diagnostics
+                and other device functionality.
+            </li>
+
+        </ul>
+
+        <p>
+            These services may be subject to their own
+            terms, privacy policies and applicable
+            legal requirements.
+        </p>
+
+        <p>
+            Relevant information is available at:
+        </p>
+
+        <ul>
+
+            <li>
+                <a href="https://policies.google.com/privacy">
+                    Google Privacy Policy
+                </a>
+            </li>
+
+            <li>
+                <a href="https://policies.google.com/terms">
+                    Google Terms of Service
+                </a>
+            </li>
+
+            <li>
+                <a href="https://play.google.com/about/play-terms/">
+                    Google Play Terms of Service
+                </a>
+            </li>
+
+            <li>
+                <a href="https://firebase.google.com/support/privacy">
+                    Firebase Privacy and Security
+                </a>
+            </li>
+
+        </ul>
+
+        <p>
+            Accepting these Terms does not replace
+            any separate consent required for
+            third-party data processing.
+        </p>
+
+    </section>
+
+    <section id="gameplay">
+
+        <h2>10. Gameplay and App Updates</h2>
+
+        <p>
+            Level Up: Anime Workout RPG is an actively
+            developed application.
+        </p>
+
+        <p>
+            We may introduce updates to improve
+            functionality, performance, security,
+            accessibility, compatibility, user experience
+            and gameplay balance.
+        </p>
+
+        <p>
+            Updates may include reasonable changes to:
+        </p>
+
+        <ul>
+
+            <li>Experience point calculations.</li>
+
+            <li>Level progression requirements.</li>
+
+            <li>Character classes and avatar designs.</li>
+
+            <li>Streaks, achievements and rewards.</li>
+
+            <li>Workout logging functionality.</li>
+
+            <li>Game mechanics and available features.</li>
+
+            <li>Device and operating system compatibility.</li>
+
+        </ul>
+
+        <p>
+            Game progression values and balancing
+            are not guaranteed to remain identical
+            across every version of the App.
+        </p>
+
+        <p>
+            In-game experience points, levels, badges
+            and rewards have no monetary value and
+            cannot be exchanged for cash.
+        </p>
+
+        <p>
+            Where an update materially affects a paid
+            service, we will comply with applicable
+            requirements concerning contractual
+            modifications, notice, continued access
+            and consumer remedies.
+        </p>
+
+        <p>
+            We will provide updates required by
+            applicable law, including relevant
+            security updates.
+        </p>
+
+        <p>
+            Nothing in this section grants us an
+            unrestricted right to remove paid features
+            or materially reduce the value of an
+            existing subscription.
+        </p>
+
+    </section>
+
+    <section id="intellectual-property">
+
+        <h2>11. Intellectual Property</h2>
+
+        <p>
+            The App, including its software, visual
+            design, character artwork, interface,
+            text, branding and game assets, is
+            protected by applicable intellectual
+            property laws.
+        </p>
+
+        <p>
+            Rights in these materials belong to us
+            or their respective rights holders.
+        </p>
+
+        <p>
+            Subject to these Terms, you are granted
+            a limited, non-exclusive licence to use
+            the App for personal, non-commercial
+            purposes.
+        </p>
+
+        <p>
+            You must not commercially exploit,
+            redistribute, reproduce or modify protected
+            App materials without appropriate permission,
+            except where permitted by applicable law.
+        </p>
+
+        <p>
+            You retain any rights you have in information
+            and original content that you enter into
+            the App.
+        </p>
+
+        <p>
+            This section does not transfer ownership
+            of your personal workout records to us.
+        </p>
+
+    </section>
+
+    <section id="termination">
+
+        <h2>12. Termination</h2>
+
+        <p>
+            You may stop using the App at any time
+            by uninstalling it.
+        </p>
+
+        <p>
+            If you have an active subscription,
+            you should separately cancel it through
+            Google Play if you do not wish it to renew.
+        </p>
+
+        <p>
+            Where technically possible, we may
+            proportionately restrict access in response
+            to serious breaches of these Terms,
+            unlawful conduct, fraud or significant
+            security risks.
+        </p>
+
+        <p>
+            Any restriction or termination will be
+            subject to applicable law and your
+            contractual and statutory rights.
+        </p>
+
+        <p>
+            Where required by law, we will provide
+            appropriate notice and applicable remedies.
+        </p>
+
+        <p>
+            Stopping use of the App does not affect
+            any rights, obligations or remedies that
+            have already arisen.
+        </p>
+
+    </section>
+
+    <section id="liability">
+
+        <h2>13. Liability and Consumer Rights</h2>
+
+        <h3>13.1 App availability</h3>
+
+        <p>
+            We aim to provide a functional, reliable
+            and reasonably secure application.
+        </p>
+
+        <p>
+            However, software may occasionally
+            experience defects, interruptions or
+            compatibility issues.
+        </p>
+
+        <p>
+            We do not guarantee uninterrupted operation
+            or compatibility with every device or
+            operating system.
+        </p>
+
+        <p>
+            This does not affect any mandatory legal
+            obligations concerning the quality,
+            functionality, security or conformity
+            of digital content and services.
+        </p>
+
+        <h3>13.2 Physical activity</h3>
+
+        <p>
+            Physical exercise involves inherent risks.
+            You are responsible for making appropriate
+            exercise decisions and using reasonable
+            care when performing physical activities.
+        </p>
+
+        <p>
+            To the extent permitted by law, we are
+            not responsible for harm caused solely
+            by unsafe exercise decisions or misuse
+            of the App that is not attributable
+            to a breach of our own legal obligations.
+        </p>
+
+        <h3>13.3 Limitations</h3>
+
+        <p>
+            To the extent permitted by applicable law,
+            we are not liable for losses that were
+            not reasonably foreseeable as a result
+            of a breach of these Terms.
+        </p>
+
+        <p>
+            The App is intended for personal use.
+            To the extent permitted by law, we are
+            not responsible for commercial losses
+            arising from unauthorised business use
+            of the App.
+        </p>
+
+        <p>
+            Nothing in these Terms excludes or
+            limits liability for:
+        </p>
+
+        <ul>
+
+            <li>
+                Death or personal injury caused
+                by negligence where liability
+                cannot lawfully be excluded.
+            </li>
+
+            <li>
+                Fraud or fraudulent misrepresentation.
+            </li>
+
+            <li>
+                Breaches of mandatory consumer
+                protection obligations.
+            </li>
+
+            <li>
+                Any other liability that cannot
+                lawfully be excluded or limited.
+            </li>
+
+        </ul>
+
+        <h3>13.4 Statutory consumer rights</h3>
+
+        <p>
+            Consumers in Ireland may have rights
+            under the Consumer Rights Act 2022
+            and other applicable legislation.
+        </p>
+
+        <p>
+            Consumers elsewhere may have additional
+            mandatory rights under the laws of
+            their country of residence.
+        </p>
+
+        <p>
+            Nothing in these Terms removes or
+            restricts those rights, including any
+            applicable rights relating to faulty
+            digital content, refunds or contractual
+            remedies.
+        </p>
+
+        <p>
+            Further information about Irish consumer
+            rights is available from the Competition
+            and Consumer Protection Commission:
+        </p>
+
+        <p>
+            <a href="https://www.ccpc.ie/">
+                www.ccpc.ie
+            </a>
+        </p>
+
+    </section>
+
+    <section id="changes">
+
+        <h2>14. Changes to These Terms</h2>
+
+        <p>
+            We may update these Terms to reflect
+            changes in the App, our services,
+            operational practices or applicable law.
+        </p>
+
+        <p>
+            The latest version will be available at:
+        </p>
+
+        <p>
+            <a href="https://myhabitsinc-beep.github.io/levelup-terms-of-service/">
+                Level Up: Anime Workout RPG Terms of Service
+            </a>
+        </p>
+
+        <p>
+            The date at the top of this document
+            identifies when these Terms were
+            last updated.
+        </p>
+
+        <p>
+            Where changes materially affect your
+            rights or obligations, we will provide
+            appropriate notice and obtain renewed
+            acceptance where required.
+        </p>
+
+        <p>
+            Updated Terms will not retrospectively
+            remove rights or remedies that have
+            already arisen under applicable law.
+        </p>
+
+        <p>
+            Changes to these Terms do not constitute
+            consent to new or expanded personal
+            data processing.
+        </p>
+
+        <p>
+            Where additional data processing requires
+            consent, a separate consent choice will
+            be requested.
+        </p>
+
+    </section>
+
+    <section id="contact">
+
+        <h2>15. Governing Law and Contact</h2>
+
+        <h3>15.1 Governing law</h3>
+
+        <p>
+            These Terms are governed by the laws
+            of Ireland.
+        </p>
+
+        <p>
+            If you are a consumer residing outside
+            Ireland, this choice of law does not
+            deprive you of mandatory consumer
+            protections available under the laws
+            applicable to you.
+        </p>
+
+        <p>
+            You retain the right to bring proceedings
+            before any competent court available
+            to you under applicable law.
+        </p>
+
+        <h3>15.2 Developer and contact information</h3>
+
+        <p>
+            If you have questions, complaints,
+            technical issues, purchase-related
+            concerns or requests regarding these
+            Terms, please contact:
+        </p>
+
+        <p>
+
+            <strong>Developer:</strong>
+            Murchadh Magee
+            <br>
+
+            <strong>Developer name:</strong>
+            MyHabitsInc
+            <br>
+
+            <strong>Country of establishment:</strong>
+            Ireland
+            <br>
+
+            <strong>Business address:</strong>
+            [INSERT BUSINESS ADDRESS]
+            <br>
+
+            <strong>Telephone:</strong>
+            [INSERT BUSINESS TELEPHONE NUMBER]
+            <br>
+
+            <strong>Email:</strong>
+
+            <a href="mailto:myhabitsinc@gmail.com">
+                myhabitsinc@gmail.com
+            </a>
+
+        </p>
+
+        <p>
+            We encourage users to contact us in the
+            first instance if they experience an
+            issue with the App or a purchase.
+        </p>
+
+        <p>
+            This does not restrict your right to
+            contact a relevant regulatory authority,
+            consumer protection organisation or
+            competent court.
+        </p>
+
+        <h3>15.3 Severability</h3>
+
+        <p>
+            If any provision of these Terms is found
+            to be unlawful or unenforceable, the
+            remaining provisions will continue to
+            apply to the extent permitted by law.
+        </p>
+
+    </section>
+
+    <footer>
+
+        <p>
+            Level Up: Anime Workout RPG
+            <br>
+            MyHabitsInc
+        </p>
+
+        <p>
+            <a href="https://myhabitsinc-beep.github.io/levelup-privacy-policy/">
+                Privacy Policy
+            </a>
+            &nbsp; | &nbsp;
+            <a href="mailto:myhabitsinc@gmail.com">
+                Contact Developer
+            </a>
+        </p>
+
+        <p>
+            &copy; 2026 MyHabitsInc.
+            All rights reserved.
+        </p>
+
+        <p>
+            <a href="#">Back to top</a>
+        </p>
+
+    </footer>
+
+</main>
+
 </body>
 </html>
